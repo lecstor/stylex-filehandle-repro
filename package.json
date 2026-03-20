@@ -1,0 +1,31 @@
+{
+  "name": "stylex-filehandle-repro",
+  "private": true,
+  "packageManager": "yarn@1.22.22",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:leak": "vitest run --reporter=default --reporter=hanging-process",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@stylexjs/stylex": "^0.17.5",
+    "@stylexjs/unplugin": "^0.17.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@stylexjs/babel-plugin": "^0.17.5",
+    "@testing-library/dom": "^10.0.0",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.0.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "jsdom": "^25.0.0",
+    "typescript": "^5.5.0",
+    "unplugin": "^2.3.11",
+    "vite": "^6.0.0",
+    "vitest": "^3.0.5"
+  }
+}
